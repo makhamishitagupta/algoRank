@@ -1,0 +1,77 @@
+.problems-page {
+  background-color: #1E1E2E;
+  min-height: 100vh;
+  padding: 2rem;
+  color: #fff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.title {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  color: #f0db4f;
+  text-align: center;
+}
+
+.problems-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #1a1a2e;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.problems-table th,
+.problems-table td {
+  padding: 1rem;
+  text-align: center;
+}
+
+.problems-table th {
+  background-color: #111122;
+  color: #f0db4f;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+.problems-table tr:nth-child(even) {
+  background-color: #151528;
+}
+
+.problems-table tr:hover {
+  background-color: #222240;
+}
+
+.btn {
+  background-color: #f0db4f;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #e6b800;
+}
+
+.difficulty {
+  padding: 0.2rem 0.6rem;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: bold;
+  color: #fff;
+}
+
+.difficulty.easy {
+  background-color: #228b22;
+}
+
+.difficulty.medium {
+  background-color: #e67e22;
+}
+
+.difficulty.hard {
+  background-color: #c0392b;
+}
